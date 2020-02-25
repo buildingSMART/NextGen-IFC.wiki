@@ -21,9 +21,11 @@ The consequence of using these highly advanced techniques is that the schema bec
 
 To guarantee a future proof IFC, the schema needs to:
 1. become predictable and consistent (to become stricter and easier during implementation);
-2. be based on methodologies that have an equivalent in multiple, modern computer interpretable languages like XML, RDF/OWL and JSON;
+2. be based on methodologies that have an equivalent in multiple, modern computer interpretable languages like XML, RDF/OWL and JSON (see picture);
 3. remove circular references and possibly add identifiers to entities that don’t have any now;
 4. improve modularity to facilitate additional domains and extensions. 
+
+![The overlap (bold line) between different machine-readable languages should be the base of IFC. Specific modelling techniques that only exist in one language should be avoided as much as possible.](https://github.com/buildingSMART/NextGen-IFC/blob/master/images/language-independent-IFC.png?raw=true)
 
 Separating the conceptual schema of IFC from the modelling language and file format, will force the opportunity to eliminate complex modelling heritage. From a more generic base, different serialisations to STEP, XML, RDF, JSON(-LD) and binary formats can be generated efficiently. This will also open the possibilities for data modellers from other domains to contribute to the development of IFC. This creates a broader community that is scalable for future challenges. 
 The clean-up needs to be sensible and reasonable. It is of vital importance to involve important stakeholders like the software vendors and other implementors. Depending on how thorough the clean-up of the schema will be, it could also influence the long-standing discussion about round tripping IFC.
