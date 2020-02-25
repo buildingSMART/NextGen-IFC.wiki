@@ -1,0 +1,1 @@
+(C) buildingSMART International Ltd.
