@@ -1,5 +1,6 @@
 ## Intro
 The Industry Foundation Classes are the flagship standard of buildingSMART. It is the most mature standard that has a long history and many implementations in software. IFC has always been defined using STEP technology. The STEP standard is very efficient and has a rich set of advanced modelling techniques to create efficient file-based data exchange. 
+The definition of IFC has quite some STEP specific modelling techniques, and over time gathered some inconsistencies. To work towards a future-proof IFC these issues need to be resolved. This page explains the objectives and sets the boundaries. Please read this whole article before contributing. Instructions how you can help will be in the text; a link to add your feedback is on the bottom of this page.
 
 ## IFC in Common Data Environments, Digital Twins and Smart Cities
 While the current structure of IFC is focussed on creating a standard for file-based exchange, new ways of working with a connected Common Data Environment (CDE), application of Digital Twins, connections to (streams of) sensor information, micro services, and future Smart cities, are demanding new requirements to IFC.
