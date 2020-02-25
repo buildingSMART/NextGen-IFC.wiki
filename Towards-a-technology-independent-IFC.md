@@ -19,7 +19,7 @@ The consequence of using these highly advanced techniques is that the schema bec
 * The many advanced data modelling structures that are available provide a wide range of options for software vendors to build implementations. This creates different implementations in software that are not interoperable. The schema needs to be stricter and eliminate ambiguity.
 * Many of the advanced structures in IFC have been proven to be too complex for software vendors to implement. The time that vendors need to implement IFC is too long, and for vendors that have lower commercial interest in supporting IFC the threshold becomes too high. This results in half-baked implementations that cause problems for end-users.
 
-To guarantee a future proof IFC, the schema needs to:
+**To guarantee a future proof IFC, the schema needs to:**
 1. become predictable and consistent (to become stricter and easier during implementation);
 2. be based on methodologies that have an equivalent in multiple, modern computer interpretable languages like XML, RDF/OWL and JSON (see picture);
 3. remove circular references and possibly add identifiers to entities that don’t have any now;
