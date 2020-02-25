@@ -27,3 +27,6 @@ To guarantee a future proof IFC, the schema needs to:
 Separating the conceptual schema of IFC from the modelling language and file format, will force the opportunity to eliminate complex modelling heritage. From a more generic base, different serialisations to STEP, XML, RDF, JSON(-LD) and binary formats can be generated efficiently. This will also open the possibilities for data modellers from other domains to contribute to the development of IFC. This creates a broader community that is scalable for future challenges. 
 The clean-up needs to be sensible and reasonable. It is of vital importance to involve important stakeholders like the software vendors and other implementors. Depending on how thorough the clean-up of the schema will be, it could also influence the long-standing discussion about round tripping IFC.
 
+## Please help!
+This repository is the place to work on the mentioned challenges. 
+Please suggest your improvements and fixes by starting an issue on: https://github.com/buildingSMART/NextGen-IFC/issues 
