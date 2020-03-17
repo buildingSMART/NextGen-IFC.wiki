@@ -3,7 +3,7 @@
 
 Use the technology that developers and end-users are already familiar with.
 
-_Example: The current bespoke GlobalId base64 encoding_
+_Example: Consider more standard hexadecimal encoding as opposed to the bespoke GlobalId base64 encoding_
 
 _Example: Consider glTF as a standardized representation of triangulated geometry_
 
@@ -13,7 +13,7 @@ _Example: Consider UTF8 as the representation for internationalized character se
 ## 2. Favors simplicity over complexity
 
 
-Complexity and additional indirections have often been added for versatility, backwards compatibility or efficiency, but simplicity should be the foremost concern _without a significant loss of expressiveness_.
+Complexity and additional indirections have often been added for versatility, upwards compatibility or efficiency, but simplicity should be the foremost concern _without a significant loss of expressiveness_.
 
 
 
@@ -69,10 +69,10 @@ Example from schema:
     
 
 
-## 3. Has no single-purpose definitions
+## 3. Has no single-purpose resources
 
 
-Single purpose definitions increase implementation effort without adding enough value. Single-purpose definitions should be prevented or eliminated when there are viable more versatile alternatives.
+Single purpose resources (analogous to the parts 4x, 5x in STEP) increase implementation effort without adding enough value. Single-purpose definitions should be prevented or eliminated when there are viable more versatile alternatives.
 
 Example: `IfcRevolvedAreaSolidTapered`
 
@@ -108,14 +108,14 @@ Quote:
             * SELF\IfcRoot.Name = "2ndLevel"
             * SELF\IfcRootDescription = "2a", or "2b"
     
-**Explanation:** The name and description attributes of the space boundary relationships typify an specialization. While understandable to enforce backwards compatibility these kind of implicit semantics should be avoided and subtypes should have been used instead (as is the case now).
+**Explanation:** The name and description attributes of the space boundary relationships typify an specialization. While understandable to enforce upwards compatibility these kind of implicit semantics should be avoided and subtypes should have been used instead (as is the case now).
 
 
 
 ## 6. Versatility
 
 
-Modeling constructs are to be limited to a well-supported subset of concepts supported in programming languages (Java, C++, C#, Python), schema languages (OWL, XSD, EXPRESS, JsonSchema), data formats (SPFF, XML, RDF, JSON, HDF5).
+Modeling constructs are to be limited to a well-supported subset of concepts supported in programming languages (Java, C++, C#, Python), schema languages (OWL, XSD, JsonSchema), data formats (SPFF, XML, RDF, JSON, HDF5).
 
 _Question: What does this imply for "algebraic sum types" (SELECT) it seems rather well supported in all formats (maybe least in HDF5)_
 
@@ -127,7 +127,7 @@ _Question: What does this imply for ordered aggregates (LIST/ARRAY) it seems rat
 Using clear attribute and entity names will prevent confusion. Do not depend on extensive documentation necessary for an initial understanding.
 
 
-## 8. A reduced implementation effort for (a) authoring (b) importing
+## 8. A reduced implementation effort for (a) authoring (b) processing
 
 
 A reduced amount of entities and geometric resources without loss of expressiveness will result in less implementation effort especially for related domains such as urban planning, facility management, geospatial systems.
@@ -135,13 +135,12 @@ A reduced amount of entities and geometric resources without loss of expressiven
 
 ## 9. Harmonious and consistent
 
-
 Consistency reduces implementation effort and confusion.
 
 _Example: IfcConnectedFaceSet.CfsFaces (`SET`) IfcPolygonalFaceSet.Faces (`LIST`)_
 
+**Explanation:** In the example above two attributes with more or less identical meaning and intention have both a different name `CfsFaces` vs just `Faces` and a different type (ordered vs unordered aggregate), there is likely no valid reason for this distinction.
 
 ## 10. Modularity
 
-
-Modularity helps in pairings with other standards and reduces implementation effort when only relevant modules need to be implemented. This means that extensive relationships between distinct resources need to be discouraged.
+Modularity helps in pairings with other standards and reduces implementation effort when only relevant modules need to be implemented. This means that extensive relationships between distinct modules need to be minimized.
