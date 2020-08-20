@@ -143,4 +143,5 @@ _Example: IfcConnectedFaceSet.CfsFaces (`SET`) IfcPolygonalFaceSet.Faces (`LIST`
 
 ## 10. Modularity
 
+No one standard can/should rule all use-cases. IFC should have a clear focus and scope. Although use-cases cán be supported is does not mean they should be when there are alternative standards available.
 Modularity helps in pairings with other standards and reduces implementation effort when only relevant modules need to be implemented. This means that extensive relationships between distinct modules need to be minimized.
